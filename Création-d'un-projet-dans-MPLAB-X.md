@@ -79,6 +79,6 @@ Dans la fenêtre de sortie un onglet *Configuration Bits* est apparu.  Il donne 
 
 Votre projet devrait ressembler à ceci :
  
-![configuration bits](https://github.com/BEAMS-EE/ELECH309/tree/main/img)
+![configuration bits](https://github.com/BEAMS-EE/ELECH309/blob/main/img/Configuration%20bits.png)
 
 Placez votre curseur sur une ligne vide en dessous de votre code et cliquez sur le bouton *Insert source code in editor* pour ajouter la définition des *Configuration bits* dans le code.
