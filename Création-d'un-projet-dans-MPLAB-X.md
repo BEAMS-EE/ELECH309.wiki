@@ -5,6 +5,9 @@ Lors de la création d'un projet, vous devez préciser une série de paramètres
 ## Le type de projet
 
 Nous allons créer des nouveaux projets pour des microcontrôleurs de *Microchip* :
+
+![createProject1](https://github.com/BEAMS-EE/ELECH309/blob/main/img/newProj1.png)
+
 * Dans le menu *File*, sélectionnez *New Project…*
 * Sélectionnez *Microchip Embedded* et *Standalone Project*
  
@@ -12,14 +15,14 @@ Nous allons créer des nouveaux projets pour des microcontrôleurs de *Microchip
 
 Un paramètre important du projet est évidemment le microcontrôleur sur lequel le programme sera exécuté.  Il définit les caractéristiques hardware de la cible : taille des mémoires, périphériques…
 
-![createProject1](https://github.com/BEAMS-EE/ELECH309/blob/main/img/newProj1.png)
+![createProject2](https://github.com/BEAMS-EE/ELECH309/blob/main/img/newProj2.png)
 
 * Dans *Family*, sélectionnez *16-bit DSCs (dsPIC33)*
 * Dans *Device*, sélectionnez *dsPIC33FJ128MC802*
 
 Le 3ème paramètre définit l'outil qui fera le lien entre votre PC et le microcontrôleur.  Il permet de transférer votre programme dans sa mémoire.  Il permet également de le débugger.
 
-![createProject2](https://github.com/BEAMS-EE/ELECH309/blob/main/img/newProj2.png)
+
 
 * Cochez *Show All*
 * Dans *Tool*, sélectionnez *Pickit 4*
