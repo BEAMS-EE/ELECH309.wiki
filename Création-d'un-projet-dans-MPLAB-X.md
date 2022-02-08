@@ -48,3 +48,37 @@ Lors de son installation, *MPLAB X* a créé un dossier *MPLABXProjects* dans vo
 Vous pouvez modifier cet emplacement, en respectant quelques restrictions : l'emplacement et le nom de votre projet ne peuvent contenir ni espace ni caractères accentués (é, à, ç…).
 Par exemple : *c:\Users\mosee\enseignement\ELECH309\2021\MPLABX\gpio1.X* est valide.
  
+
+## Ajout d'un fichier
+
+Le projet ne contient aucun fichier source.  Pour en ajouter un :
+
+* Dans le menu *File*, sélectionnez *New File …*
+* Dans l'étape *Choose File Type*
+  * Dans *Categories*, choisissez *icrochip Embedded/XC16 Compiler*
+  * Dans *File Types*, vous êtes obligé de choisir *mainXC16.c*
+* Dans l'étape *Name and Location*, donnez un nom à votre fichier.  En C, le fichier source principal d'un projet est généralement nommé *main.c*
+
+Le fichier ainsi créé contient déjà un squelette de code.
+
+## Configuration bits
+
+Il reste une dernière étape pour avoir un projet fonctionnel : définir les *Configuration bits*.
+
+Ces bits servent à indiquer au *dsPIC* comment il doit fonctionner.  Par exemple, il a besoin d'une horloge (comme tous les processeurs).  Toutefois, il possède plusieurs oscillateurs internes et peut aussi utiliser une horloge externe.  Il faut donc un moyen de lui indiquer quelle horloge il doit utiliser.
+
+La valeur de ces "Configuration bits* peut être définie dans le code source. Ils seront écrit dans le *dsPIC*, en même temps que le code du projet.
+
+* Dans le menu *Production*, sélectionnez *Set Configuration Bits*
+
+Dans la fenêtre de sortie un onglet *Configuration Bits* est apparu.  Il donne leur valeur par défaut.  Nous devons en changer quelques-unes pour correspondre à notre application :
+
+* Changez l'option de
+  * *FNOSC* en *FRC*
+  * *FWDTEN* en *OFF*
+
+Votre projet devrait ressembler à ceci :
+ 
+![configuration bits](https://github.com/BEAMS-EE/ELECH309/tree/main/img)
+
+Placez votre curseur sur une ligne vide en dessous de votre code et cliquez sur le bouton *Insert source code in editor* pour ajouter la définition des *Configuration bits* dans le code.
