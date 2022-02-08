@@ -11,7 +11,7 @@ Un *IDE* a pour but d'être l'interface unique par laquelle le programmeur peut 
 * un tableau de bord qui résume les informations de configuration du projet
 * des barres d'outils et des menus permettant de lancer les autres outils : le compilateur, le debugger, le simulateur et le programmateur
 
-![Fenêtre principale de MPLAB X](img/MPLABX.png)
+![Fenêtre principale de MPLAB X](https://github.com/BEAMS-EE/ELECH309/blob/main/img/MPLABX.png)
 
 ## Installation de la suite d'outils
 
@@ -24,7 +24,7 @@ C'est l'environnement de développement intégré (IDE) de *Microchip* pour tous
 
 Comme nous ne l'utiliserons que pour la famille des *dsPIC*, vous pouvez n'installer que leur support :
 
-![Options d'installation](img/install_options.png)
+![Options d'installation](https://github.com/BEAMS-EE/ELECH309/blob/main/img/install_options.png)
 
 Les valeurs par défaut des autres boîtes de dialogue peuvent être gardées.
 
