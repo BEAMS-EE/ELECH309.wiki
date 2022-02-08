@@ -12,7 +12,7 @@ Nous allons créer des nouveaux projets pour des microcontrôleurs de *Microchip
 
 Un paramètre important du projet est évidemment le microcontrôleur sur lequel le programme sera exécuté.  Il définit les caractéristiques hardware de la cible : taille des mémoires, périphériques…
 
-![createProject1](/img/newProj1.png)
+![createProject1](https://github.com/BEAMS-EE/ELECH309/blob/main/img/newProj1.png)
 
 * Dans *Family*, sélectionnez *16-bit DSCs (dsPIC33)*
 * Dans *Device*, sélectionnez *dsPIC33FJ128MC802*
